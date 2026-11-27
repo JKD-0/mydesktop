@@ -1,36 +1,54 @@
 {
     "sittings": {
-        "title_visible": false,
+        "title_visible": true,
         "background_rgb": "0, 0, 0",
-        "background_opacity": "0.6"
+        "background_opacity": "0.6",
+        "ontop": true
     },
     "cards": [
         {
             "index": 1,
+            "type": "clock",
+            "ontop": true,
+            "title": "时钟",
+            "info": "--:--:--",
+            "width": 340,
+            "height": 150,
+            "x": 50,
+            "y": 50
+        },
+        {
+            "index": 2,
+            "type": "text",
+            "ontop": false,
             "title": "标题1",
             "info": "这是一个测试卡片\n可以在桌面上拖动\n也可以在桌面上框选图标",
             "width": 340,
             "height": 150,
-            "x": 650,
-            "y": 344
+            "x": 249,
+            "y": 120
         },
         {
-            "index": 2,
+            "index": 3,
+            "type": "text",
+            "ontop": false,
             "title": "标题2",
             "info": "这是一个测试卡片\n可以在桌面上拖动\n也可以在桌面上框选图标",
             "width": 340,
             "height": 150,
-            "x": 500,
-            "y": 223
+            "x": 650,
+            "y": 300
         },
         {
-            "index": 3,
+            "index": 4,
+            "type": "text",
+            "ontop": false,
             "title": "测试3",
             "info": "这是一个测试卡片3\n可以在桌面上拖动\n也可以在桌面上框选图标",
             "width": 340,
             "height": 150,
-            "x": 1549,
-            "y": 900
+            "x": 1000,
+            "y": 500
         }
     ]
 }
