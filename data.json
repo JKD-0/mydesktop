@@ -1,9 +1,12 @@
 {
     "sittings": {
-        "title_visible": true,
+        "title_visible": false,
+        "inner_title_visible": false,
         "background_rgb": "0, 0, 0",
         "background_opacity": "0.6",
-        "ontop": true
+        "ontop": true,
+        "weather_latitude": 36.61,
+        "weather_longitude": 114.49
     },
     "cards": [
         {
@@ -12,30 +15,24 @@
             "ontop": true,
             "title": "时钟",
             "info": "--:--:--",
-            "width": 340,
-            "height": 150,
-            "x": 50,
-            "y": 50
+            "x": 639,
+            "y": 0,
+            "info_style": "color: #F5F6FA; background: transparent; font-size: 36px"
         },
         {
             "index": 2,
-            "type": "text",
+            "type": "date",
             "ontop": false,
-            "title": "标题1",
-            "info": "这是一个测试卡片\n可以在桌面上拖动\n也可以在桌面上框选图标",
-            "width": 340,
-            "height": 150,
-            "x": 249,
-            "y": 120
+            "title": "日期",
+            "info": "2077-07-07",
+            "x": 678,
+            "y": 78
         },
         {
             "index": 3,
-            "type": "text",
+            "type": "weather",
             "ontop": false,
-            "title": "标题2",
-            "info": "这是一个测试卡片\n可以在桌面上拖动\n也可以在桌面上框选图标",
-            "width": 340,
-            "height": 150,
+            "title": "天气",
             "x": 650,
             "y": 300
         },
@@ -45,8 +42,6 @@
             "ontop": false,
             "title": "测试3",
             "info": "这是一个测试卡片3\n可以在桌面上拖动\n也可以在桌面上框选图标",
-            "width": 340,
-            "height": 150,
             "x": 1000,
             "y": 500
         }
